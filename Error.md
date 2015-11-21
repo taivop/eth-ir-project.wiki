@@ -1,4 +1,5 @@
-`> run
+```
+> run
 [info] Running main.scala.Main 
 Number of files in zips = 3611
 [Fatal Error] :1:1: Content is not allowed in prolog.
@@ -25,4 +26,5 @@ java.lang.RuntimeException: Nonzero exit code: 1
 	at scala.sys.package$.error(package.scala:27)
 [trace] Stack trace suppressed: run last compile:run for the full output.
 [error] (compile:run) Nonzero exit code: 1
-[error] Total time: 0 s, completed Nov 21, 2015 5:17:08 PM`
+[error] Total time: 0 s, completed Nov 21, 2015 5:17:08 PM
+```
